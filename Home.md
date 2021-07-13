@@ -1,2 +1,2 @@
 ## Welcome to the Beacon-Config wiki!
-Example: `import[beacon.lang.json]{"SYNTAX": "FUNCTION[TXT_NUM_OR_OTHER]{JSON_DATA"} showtxt.screen["Hello, World!"]`
+Example: `import[beacon.lang.json]{"SYNTAX": "FUNCTION[TXT_NUM_OR_OTHER]{JSON_DATA"} showtxt.screen["Hello, World!"]{"FONT": "Ubuntu" ,"STYLE": "Regular 400" ,"SRC": "https://fonts.google.com/specimen/Ubuntu#glyphs"}`
